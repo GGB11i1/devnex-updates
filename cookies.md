@@ -1,14 +1,14 @@
 # Cookies
 
-Last changed: December 30, 2026
+Last changed: December 31, 2026
 
-## DEVNEX itself
+## DevNex TV itself
 
-Uses no cookies and no tracking. It keeps your settings in this device's own storage because it could not work without them. That is why DEVNEX shows no cookie question of its own.
+Uses no cookies and no tracking. It keeps your settings in this device's own storage because it could not work without them. That is why DevNex TV shows no cookie question of its own.
 
 ## Services and websites
 
-The pages you open set their own cookies, for sign-ins and often for measuring and ads. They ask with their own banner. DEVNEX never answers it for you and never hides it.
+The pages you open set their own cookies, for sign-ins and often for measuring and ads. They ask with their own banner. DevNex TV never answers it for you and never hides it.
 
 ## Loading ahead
 
