@@ -1,18 +1,18 @@
 # Licenses and credits
 
-Last changed: December 30, 2026
+Last changed: December 31, 2026
 
-## Programs inside DEVNEX
+## Programs inside DevNex TV
 
-Electron (MIT license) in the version by castlabs, with Chromium and many smaller parts. Their license texts come with DEVNEX, in the files LICENSE.electron.txt and LICENSES.chromium.html. DEVNEX has no advertising, analytics or other tracking parts by third parties.
+Electron (MIT license) in the version by castlabs, with Chromium and many smaller parts. Their license texts come with DevNex TV, in the files LICENSE.electron.txt and LICENSES.chromium.html. DevNex TV has no advertising, analytics or other tracking parts by third parties.
 
 ## The system
 
-Where DEVNEX is the whole system, it is based on Debian, which neither makes nor endorses it. Debian is a registered trademark owned by Software in the Public Interest, Inc. The licenses are in /usr/share/doc on this TV.
+Where DevNex TV is the whole system, it is based on Debian, which neither makes nor endorses it. Debian is a registered trademark owned by Software in the Public Interest, Inc. The licenses are in /usr/share/doc on this TV.
 
 ## Source code
 
-Linux and many other parts are free software under the GNU GPL, LGPL and other licenses. For at least three years after you received DEVNEX, and as long as it is supported, anyone who asks gets the complete source code of those parts for that version, for no more than the cost of sending it. Name the version shown in Settings, About. Greyson Biggs, DEVNEX, McMinnville, Oregon, USA. Email: biggsgreyson2@gmail.com
+Linux and many other parts are free software under the GNU GPL, LGPL and other licenses. For at least three years after you received DevNex TV, and as long as it is supported, anyone who asks gets the complete source code of those parts for that version, for no more than the cost of sending it. Name the version shown in Settings, About. Greyson Biggs, DevNex TV, McMinnville, Oregon, USA. Email: biggsgreyson2@gmail.com
 
 ## Lettering
 
@@ -24,11 +24,11 @@ Scenery photos from Unsplash, under the Unsplash License, by: Nicola Perantoni, 
 
 ## Music and sounds
 
-The soundtrack and all interface sounds were made for DEVNEX.
+The soundtrack and all interface sounds were made for DevNex TV.
 
 ## Names
 
-Names of apps, services and stores are trademarks of their owners. DEVNEX uses them only to say what opens, and is not connected with them. DEVNEX contains no logos of others: an app icon you see comes from that service's own website, shown unchanged, and belongs to its owner. Settings, General turns icons off.
+Names of apps, services and stores are trademarks of their owners. DevNex TV uses them only to say what opens, and is not connected with them. DevNex TV contains no logos of others: an app icon you see comes from that service's own website, shown unchanged, and belongs to its owner. Settings, General turns icons off.
 
 ## Information
 
