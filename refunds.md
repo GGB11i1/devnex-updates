@@ -1,6 +1,6 @@
 # Payments and refunds
 
-Last changed: December 31, 2026
+Last changed: January 1, 2027
 
 ## Paying for DevNex TV
 
