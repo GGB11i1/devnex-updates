@@ -1,6 +1,6 @@
 # Payments and refunds
 
-Last changed: December 29, 2026
+Last changed: December 30, 2026
 
 ## Paying for DEVNEX
 
