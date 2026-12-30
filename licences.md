@@ -1,6 +1,6 @@
 # Licenses and credits
 
-Last changed: December 31, 2026
+Last changed: January 1, 2027
 
 ## Programs inside DevNex TV
 
