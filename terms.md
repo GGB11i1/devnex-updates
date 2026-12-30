@@ -1,6 +1,6 @@
 # Terms of use
 
-Last changed: December 29, 2026
+Last changed: December 30, 2026
 
 ## What DEVNEX is
 
@@ -33,6 +33,10 @@ DEVNEX is given as it is. It can have faults, and it cannot be promised that eve
 ## Responsibility
 
 As far as the law allows, the maker is not liable for loss or damage from using DEVNEX. Installing it on a disk erases that disk. Rights that the law gives you and that cannot be given up stay as they are.
+
+## How long updates come
+
+The maker has not set an end date for updates yet. Where DEVNEX is the whole system, the system parts come from Debian 13. The Debian project plans regular security updates until August 9, 2028, and long-term support for many parts until June 30, 2030.
 
 ## Changes
 
