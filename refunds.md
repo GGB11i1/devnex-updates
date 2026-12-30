@@ -1,18 +1,18 @@
 # Payments and refunds
 
-Last changed: December 30, 2026
+Last changed: December 31, 2026
 
-## Paying for DEVNEX
+## Paying for DevNex TV
 
-You pay once, in the store where you download it. The price there includes everything DEVNEX charges: no subscription, no paid extras, no fees later. Sales tax is shown before you pay.
+You pay once, in the store where you download it. The price there includes everything DevNex TV charges: no subscription, no paid extras, no fees later. Sales tax is shown before you pay.
 
 ## 14 days to change your mind
 
-If DEVNEX is not for you, or does not work on your computer, ask for your money back within 14 days of buying. You get the full price back, without giving a reason, the way you paid. Ask through the store's receipt email, or the contact below. Please stop using DEVNEX afterwards.
+If DevNex TV is not for you, or does not work on your device, ask for your money back within 14 days of buying. You get the full price back, without giving a reason, the way you paid. Ask through the store's receipt email, or the contact below. Please stop using DevNex TV afterwards.
 
 ## Try before you install
 
-DEVNEX runs from the USB stick without changing your computer. Check picture, sound, Wi-Fi and the services you care about before you install it on a disk.
+DevNex TV runs from the USB stick without changing what is on the disk. Check picture, sound, Wi-Fi and the services you care about before you install it on a disk.
 
 ## Your legal rights
 
@@ -20,8 +20,8 @@ Rights that the law where you live gives you for faulty products or for cancelli
 
 ## Plans and shopping
 
-Many services need a paid plan of their own; DEVNEX marks the ones it knows. What you buy from a service or a store is between you and them, on their page, with their prices and their refund rules. DEVNEX earns nothing from it.
+Many services need a paid plan of their own; DevNex TV marks the ones it knows. What you buy from a service or a store is between you and them, on their page, with their prices and their refund rules. DevNex TV earns nothing from it.
 
 ## Contact
 
-Greyson Biggs, DEVNEX, McMinnville, Oregon, USA. Email: biggsgreyson2@gmail.com
+Greyson Biggs, DevNex TV, McMinnville, Oregon, USA. Email: biggsgreyson2@gmail.com
