@@ -1,6 +1,6 @@
 # Privacy policy
 
-Last changed: December 31, 2026
+Last changed: January 1, 2027
 
 ## In short
 
@@ -36,7 +36,15 @@ DevNex TV has no camera of its own: pictures for Camera are taken with your phon
 
 ## Phone remote
 
-Off until you turn it on, or choose your phone in setup, Camera, Photos or Music. It works only in your home network, for phones that scanned the code. Your answers in setup, and the pictures and songs you choose, go from the phone straight to this TV and nowhere else. This traffic in your home is not encrypted, so never type a password on the phone page.
+Off until you turn it on, or choose your phone in setup, Camera, Photos or Music. It works only in your home network, for phones that scanned the code. Your answers in setup, and the pictures and songs you choose, go from the phone straight to this TV and nowhere else. This traffic in your home is not encrypted, so never type a password on the phone page. What you tell the assistant is understood on this TV and not kept or sent on; if you speak, your phone's own keyboard turns it into words, under the rules of its maker.
+
+## Casting and phone notifications
+
+Both are off until you turn them on in Settings. With Cast on, phones in your home network can see a TV named “DevNex TV” and start YouTube on it; YouTube then connects the two under its own rules. As a speaker, the TV takes sound over Bluetooth from phones you let in. Phone notifications come encrypted from the KDE Connect app on your Android phone, only after you compared a code. They are shown for a few seconds and not kept. DevNex TV keeps the names of these phones and a key for each. KDE Connect is made by others and has its own terms.
+
+## Hardware report
+
+“Hardware report” lists what is built into this TV and what its system says about sound and Bluetooth, without names, addresses or apps. It stays on the TV unless you send it to your paired phone yourself.
 
 ## Children
 
